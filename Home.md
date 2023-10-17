@@ -1,4 +1,4 @@
-MYSQL-Api (English)
+#MYSQL-Api (English)
 
 The MYSQL api also called JMA is responsible for communication between a MYSQL server and your Java project. Important: To be able to use the Api optimally SQL knowledge is recommended but not necessary.
 
