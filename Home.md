@@ -13,18 +13,11 @@ JMA (Java MYSQL API)
 ![a](https://repository-images.githubusercontent.com/456002691/dbb9c775-7291-4d06-aa96-6ef3d0901630)
 
 Maven Integration: 
-
-Repository:
-
-        <repository>
-            <id>Golden-Developer</id>
-            <url>https://nexus.golden-developer.de/repository/maven-public/</url>
-        </repository>
             
 Dependency:
 
     <dependency>
-	    <groupId>com.github.golden-developer</groupId>
+	    <groupId>io.github.coho04</groupId>
 	    <artifactId>MYSQL-Api</artifactId>
 	    <version>{$version}</version>
 	</dependency>
